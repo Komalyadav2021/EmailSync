@@ -1,0 +1,67 @@
+/* Emails Page Styles */
+.emails {
+  padding: 0;
+  background: #c19e9e; /* dark background */
+  color: #f0f0f0;
+}
+
+.placeholderCard {
+  text-align: center;
+  padding: 60px 40px;
+  border-radius: 12px;
+  background: rgba(35, 35, 35, 0.85); /* dark glassy card */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  transition: all 0.3s;
+}
+
+.placeholderCard:hover {
+  background: rgba(35, 35, 35, 0.95);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.8);
+}
+
+.placeholderContent {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #f0f0f0;
+}
+
+.placeholderIcon {
+  font-size: 64px;
+  color: #00e0ff; /* neon accent color */
+  margin-bottom: 24px;
+  transition: transform 0.3s, text-shadow 0.3s;
+}
+
+.placeholderIcon:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 12px #00e0ff, 0 0 24px #00e0ff;
+}
+
+.featureList {
+  text-align: left;
+  max-width: 400px;
+  margin: 24px auto;
+  padding-left: 20px;
+}
+
+.featureList li {
+  margin-bottom: 8px;
+  color: #ccc; /* readable on dark background */
+  transition: color 0.3s;
+}
+
+.featureList li:hover {
+  color: #00e0ff; /* neon hover effect */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .placeholderCard {
+    padding: 40px 20px;
+  }
+  
+  .placeholderIcon {
+    font-size: 48px;
+  }
+}

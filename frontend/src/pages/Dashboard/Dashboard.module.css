@@ -1,0 +1,132 @@
+/* Dashboard Styles */
+.dashboard {
+  padding: 0;
+  background: #c19e9e; /* dark background */
+  color: #fdfafa; /* readable text */
+}
+
+.statsRow,
+.contentRow {
+  margin-bottom: 24px;
+}
+
+.espItem {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.espInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Card hover effects */
+.dashboard .ant-card {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(30, 22, 22, 0.15);
+  background: rgba(34, 27, 27, 0.85); /* dark glassy card */
+  backdrop-filter: blur(8px);
+  color: #f0f0f0;
+}
+
+.dashboard .ant-card:hover {
+  box-shadow: 0 8px 20px rgba(87, 57, 92, 0.6);
+  transform: translateY(-2px);
+  background: rgba(35, 35, 35, 0.95);
+}
+
+/* Statistics cards */
+.dashboard .ant-statistic-title {
+  color: #aaa; /* brighter for visibility */
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.dashboard .ant-statistic-content {
+  font-size: 24px;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+/* List items */
+.dashboard .ant-list-item {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #f0f0f0;
+}
+
+.dashboard .ant-list-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard .ant-list-item-meta-title {
+  margin-bottom: 4px;
+  font-size: 14px;
+  color: #f0f0f0;
+}
+
+.dashboard .ant-list-item-meta-description {
+  font-size: 12px;
+  color: #aaa;
+}
+
+/* Progress bars */
+.dashboard .ant-progress {
+  margin-top: 8px;
+}
+
+/* Quick actions */
+.dashboard .ant-btn {
+  height: 40px;
+  font-size: 14px;
+  border-radius: 6px;
+  background: rgba(0, 224, 255, 0.15);
+  color: #00e0ff;
+  border: none;
+  transition: all 0.3s;
+}
+
+.dashboard .ant-btn:hover {
+  background: rgba(0, 224, 255, 0.3);
+  box-shadow: 0 0 8px #00e0ff;
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .statsRow .ant-col {
+    margin-bottom: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard {
+    padding: 0;
+  }
+  
+  .statsRow,
+  .contentRow {
+    margin-bottom: 16px;
+  }
+  
+  .dashboard .ant-card {
+    margin-bottom: 16px;
+  }
+  
+  .dashboard .ant-statistic-content {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .dashboard .ant-statistic-content {
+    font-size: 18px;
+  }
+  
+  .dashboard .ant-btn {
+    height: 36px;
+    font-size: 13px;
+  }
+}

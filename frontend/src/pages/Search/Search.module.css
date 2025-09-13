@@ -1,0 +1,127 @@
+/* Search Page Styles */
+.search {
+  padding: 0;
+  background: #c19e9e; /* dark background */
+  color: #f0f0f0;
+}
+
+.searchCard,
+.placeholderCard {
+  text-align: center;
+  padding: 40px;
+  border-radius: 12px;
+  background: rgba(35, 35, 35, 0); /* dark glassy card */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(24, 22, 22, 0.6);
+  margin-bottom: 24px;
+  transition: all 0.3s;
+}
+
+.searchCard:hover,
+.placeholderCard:hover {
+  background: rgba(35, 35, 35, 0.95);
+  box-shadow: 0 12px 24px rgba(56, 53, 53, 0.8);
+}
+
+.searchContent,
+.placeholderContent {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #f0f0f0;
+}
+
+.searchIcon {
+  font-size: 48px;
+  color: #23292a; /* neon accent */
+  margin-bottom: 16px;
+  transition: transform 0.3s, text-shadow 0.3s;
+}
+
+.searchIcon:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 12px #454b4b, 0 0 24px #2c3132;
+}
+
+.searchBox {
+  margin-top: 32px;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.searchInput {
+  border-radius: 8px;
+}
+
+.searchInput .ant-input {
+  border-radius: 8px 0 0 8px;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  padding: 12px 16px;
+  font-size: 16px;
+  background: rgba(50, 50, 50, 0.7);
+  color: #f0f0f0;
+}
+
+.searchInput .ant-input:focus,
+.searchInput .ant-input:hover {
+  border-color: #00e0ff;
+  box-shadow: 0 0 0 2px rgba(28, 28, 29, 0.2);
+}
+
+.searchInput .ant-input-search-button {
+  border-radius: 0 8px 8px 0;
+  border: 2px solid #4b5253;
+  background: #4b5d60;
+  color: #1e1e1e;
+  height: 48px;
+  padding: 0 24px;
+  transition: all 0.3s;
+}
+
+.searchInput .ant-input-search-button:hover {
+  background: #393f40;
+  border-color: #343b3c;
+}
+
+.featureList {
+  text-align: left;
+  max-width: 400px;
+  margin: 24px auto;
+  padding-left: 20px;
+}
+
+.featureList li {
+  margin-bottom: 8px;
+  color: #ccc; /* readable on dark background */
+  transition: color 0.3s;
+}
+
+.featureList li:hover {
+  color: #343a3b; /* neon hover */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .searchCard,
+  .placeholderCard {
+    padding: 24px;
+  }
+  
+  .searchIcon {
+    font-size: 40px;
+  }
+  
+  .searchBox {
+    margin-top: 24px;
+  }
+  
+  .searchInput .ant-input {
+    font-size: 14px;
+    padding: 10px 14px;
+  }
+  
+  .searchInput .ant-input-search-button {
+    height: 44px;
+    padding: 0 20px;
+  }
+}

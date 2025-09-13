@@ -1,0 +1,179 @@
+
+.placeholderCard {
+  text-align: center;
+  padding: 4rem 2rem;
+  border-radius: 12px;
+  background: rgba(35, 35, 35, 0.85); /* dark glassy card */
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6); /* stronger shadow for depth */
+  transition: all 0.3s;
+}
+
+.placeholderCard:hover {
+  background: rgba(35, 35, 35, 0.95);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.8);
+}
+
+.placeholderContent {
+  max-width: 600px;
+  margin: 0 auto;
+  color: #f0f0f0;
+}
+
+.placeholderIcon {
+  font-size: 64px;
+  color: #00e0ff; /* neon accent color */
+  margin-bottom: 24px;
+  transition: transform 0.3s, text-shadow 0.3s;
+}
+
+.placeholderIcon:hover {
+  transform: scale(1.1);
+  text-shadow: 0 0 12px #00e0ff, 0 0 24px #00e0ff;
+}
+
+.featureList {
+  text-align: left;
+  max-width: 400px;
+  margin: 24px auto;
+  padding-left: 20px;
+}
+
+.featureList li {
+  margin-bottom: 8px;
+  color: #ccc; /* readable on dark background */
+  transition: color 0.3s;
+}
+
+.featureList li:hover {
+  color: #00e0ff; /* neon hover effect */
+}
+
+/* Responsive Design */
+
+/* Medium screens */
+@media (max-width: 992px) {
+  .placeholderCard {
+    padding: 50px 30px;
+  }
+
+  .placeholderIcon {
+    font-size: 56px;
+  }
+
+  .featureList {
+    max-width: 350px;
+  }
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+  .placeholderCard {
+    padding: 40px 20px;
+  }
+
+  .placeholderIcon {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+
+  .featureList {
+    max-width: 300px;
+    margin: 16px auto;
+    padding-left: 16px;
+  }
+
+  .featureList li {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 576px) {
+  .placeholderCard {
+    padding: 30px 16px;
+  }
+
+  .placeholderIcon {
+    font-size: 40px;
+    margin-bottom: 16px;
+  }
+
+  .placeholderContent {
+    max-width: 90%;
+  }
+
+  .featureList {
+    max-width: 90%;
+    margin: 12px auto;
+    padding-left: 12px;
+  }
+
+  .featureList li {
+    font-size: 13px;
+    margin-bottom: 4px;
+  }
+}
+
+/* Email Account Card Actions */
+.accountActions {
+  display: flex;
+  flex-wrap: wrap; /* allows wrapping on small screens */
+  gap: 16px;       /* spacing between buttons */
+  margin-top: 12px;
+}
+
+.accountActions button,
+.accountActions a {
+  white-space: nowrap; /* prevents text from breaking in the middle */
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  min-width: 0; /* allows flex items to shrink */
+  box-sizing: border-box;
+}
+
+/* Icon inside buttons */
+.accountActions button .icon,
+.accountActions a .icon {
+  font-size: 16px;
+  margin-right: 8px;
+  flex-shrink: 0;
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .accountActions {
+    flex-direction: column; /* stack buttons vertically on very small screens */
+    gap: 8px;
+  }
+
+  .accountActions button,
+  .accountActions a {
+    width: 100%; /* full width buttons */
+    text-align: left;
+    justify-content: flex-start;
+    white-space: normal; /* allow text wrap */
+  }
+
+  .accountActions button .icon,
+  .accountActions a .icon {
+    font-size: 14px;
+    margin-right: 6px;
+  }
+
+  /* Delete button only shows icon on small screens */
+  .accountActions button.delete span.text,
+  .accountActions a.delete span.text {
+    display: none;
+  }
+
+  .accountActions button.delete .icon,
+  .accountActions a.delete .icon {
+    margin: 0;
+    font-size: 18px;
+  }
+} 
